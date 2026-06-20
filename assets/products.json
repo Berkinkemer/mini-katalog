@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Kulaklık",
+    "description": "Günlük kullanım için hafif ve konforlu kablosuz kulak içi kulaklık. Aktif gürültü engelleme ve uzun pil ömrü.",
+    "price": 1299.0,
+    "imagePath": "assets/images/wireless_earbuds.png",
+    "specs": { "Tür": "Kulak içi", "Pil": "24 saat", "Renk": "Beyaz" }
+  },
+  {
+    "id": 2,
+    "name": "Kulak Üstü Kulaklık",
+    "description": "Stüdyo kalitesinde ses sunan kulak üstü kulaklık. Yumuşak yastıklar ve katlanabilir tasarım.",
+    "price": 2499.0,
+    "imagePath": "assets/images/over_ear_headphones.png",
+    "specs": { "Tür": "Kulak üstü", "Pil": "30 saat", "Renk": "Siyah" }
+  },
+  {
+    "id": 3,
+    "name": "Akıllı Hoparlör",
+    "description": "Oda dolduran zengin ses veren akıllı hoparlör. Sesli asistan desteği ve çok yönlü ses dağıtımı.",
+    "price": 1999.0,
+    "imagePath": "assets/images/smart_speaker.png",
+    "specs": { "Tür": "Masaüstü", "Bağlantı": "Wi-Fi", "Renk": "Gri" }
+  },
+  {
+    "id": 4,
+    "name": "Mini Hoparlör",
+    "description": "Boyutuna göre şaşırtıcı derecede güçlü ses veren taşınabilir mini hoparlör. 360 derece ses.",
+    "price": 899.0,
+    "imagePath": "assets/images/mini_speaker.png",
+    "specs": { "Tür": "Taşınabilir", "Bağlantı": "Bluetooth", "Renk": "Turuncu" }
+  },
+  {
+    "id": 5,
+    "name": "Tablet 11",
+    "description": "Hem eğlence hem iş için ideal 11 inç tablet. Canlı ekran ve gün boyu süren pil.",
+    "price": 8499.0,
+    "imagePath": "assets/images/tablet.png",
+    "specs": { "Ekran": "11 inç", "Depolama": "128 GB", "Renk": "Gümüş" }
+  },
+  {
+    "id": 6,
+    "name": "Dizüstü Bilgisayar 14",
+    "description": "İnce, hafif ve güçlü 14 inç dizüstü bilgisayar. Profesyonel işler ve günlük kullanım için.",
+    "price": 32999.0,
+    "imagePath": "assets/images/laptop.png",
+    "specs": { "Ekran": "14 inç", "RAM": "16 GB", "Renk": "Uzay Grisi" }
+  }
+]
